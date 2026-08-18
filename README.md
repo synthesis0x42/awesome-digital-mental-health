@@ -8,6 +8,9 @@ KIDS HELPLINE AND SUICIDE HOTLINES ARE ASS.
 [**You feel like shit: An Interactive Self-Care Guide**](https://philome.la/jace_harr/you-feel-like-shit-an-interactive-self-care-guide/index.html?mod=e2this)   
 literally what it says on the tin. really, really good. could and probably should be a go-to.
 
+[Masked But Aware Crisis Mode](https://www.maskedbutaware.nl/en/tools/crisis-mode)
+cuts down decisions during overload and gives you simple ways to communicate what you need. it is self-help, not emergency support.
+
 [**Self-Harm Alternatives That Work | HealthyPlace**](https://www.healthyplace.com/abuse/self-injury/alternatives-to-self-harm-self-injury)  
 emergency (if you feel like s/h) 
 
