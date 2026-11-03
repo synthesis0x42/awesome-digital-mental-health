@@ -93,9 +93,6 @@ harder to use than GoodMinds, but can facilitate looking for a psychologist/psyc
 [NewAccess mental health coaching \- Beyond Blue](https://www.beyondblue.org.au/get-support/newaccess-mental-health-coaching)   
 free mental health coaching/therapy, no GP referral needed
 
-[Pi AI](https://pi.ai/)  
-chat anonymously with emotionally intelligent AI, no signup needed. best to use an alias for opsec reasons.
-
 ## Repositories/directories (AUS ONLY excluding autisticasfxxk)
 
 [**Links | Autistic As Fxxk**](https://www.autisticasfxxk.com/links/)   
